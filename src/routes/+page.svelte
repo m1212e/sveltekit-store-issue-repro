@@ -2,6 +2,7 @@
     import { dataGenerator } from "$lib/data";
 
     const data = await dataGenerator()
+    // if you remove the below line, it fails
     console.log($data.id)
 </script>
 
